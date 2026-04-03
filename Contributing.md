@@ -1,3 +1,8 @@
+---
+layout: page
+title: Contributing
+---
+
 # Contributing
 
 We welcome contributions! Here's how you can help:

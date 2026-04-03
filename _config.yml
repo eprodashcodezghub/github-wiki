@@ -1,0 +1,17 @@
+title: GitHub Wiki
+description: Project Wiki
+baseurl: ""
+url: ""
+
+theme: minima
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock

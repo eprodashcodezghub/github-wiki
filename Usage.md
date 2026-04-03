@@ -1,3 +1,8 @@
+---
+layout: page
+title: Usage
+---
+
 # Usage
 
 ## Basic Usage

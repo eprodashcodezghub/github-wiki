@@ -1,3 +1,8 @@
+---
+layout: page
+title: FAQ
+---
+
 # FAQ
 
 ## Common Questions
